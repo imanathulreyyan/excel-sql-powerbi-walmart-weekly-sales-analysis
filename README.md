@@ -112,7 +112,9 @@ The data is an Excel Table named `tblWalmart` with helper columns for year, mont
 
 Files: [`sql/queries.sql`](sql/queries.sql) and the result screenshots in [`sql/images/`](sql/images/)
 
-Import `Walmart.csv` into DB Browser for SQLite as `walmart_raw`, then run the queries in order. **Query 1** builds the clean table `walmart` (real dates, year, month, holiday names). The checks in Queries 3 and 4 return 0, and Query 24 creates three views for Power BI.
+[`sql/queries.sql`](sql/queries.sql) contains all 24 queries. Result screenshots are included for the 8 key queries (5, 6, 7, 12, 15, 17, 21 and 23), which are linked in the table below.
+
+Import [`Walmart.csv`](data/Walmart.csv) into DB Browser for SQLite as `walmart_raw`, then run the queries in order. **Query 1** builds the clean table `walmart` (real dates, year, month, holiday names). The checks in Queries 3 and 4 return 0, and Query 24 creates three views for Power BI.
 
 | # | Query | What it answers |
 |---|---|---|
