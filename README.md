@@ -249,7 +249,8 @@ excel-sql-powerbi-walmart-weekly-sales-analysis/
 ├── sql/
 │   ├── queries.sql
 │   └── images/            (8 query result screenshots)
-├── data/                  (raw CSV is not stored, see Dataset)
+├── data/
+       └── Walmart.csv              
 └── powerbi/
     ├── Walmart_Sales.pbix
     ├── Walmart_Dashboard.pdf
