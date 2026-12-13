@@ -97,7 +97,7 @@ Decisions:
 
 ## 📊 Stage 1: Excel
 
-File: [`excel/Walmart_Sales_Analysis.xlsx`](excel/Walmart_Sales_Analysis.xlsx)
+File: [`excel/Walmart_Sales.xlsx`](excel/Walmart_Sales.xlsx)
 
 The data is an Excel Table named `tblWalmart` with helper columns for year, month and holiday name. Five PivotTables (`Pivot_Holiday`, `Pivot_Store`, `Pivot_Month`, `Pivot_Year`, `Pivot_Trend`) feed the charts. A `Calc` sheet holds the `CORREL` checks for temperature, fuel price, CPI and unemployment.
 
@@ -243,7 +243,7 @@ A column that is sorted by another column also keeps the filter on its sort colu
 excel-sql-powerbi-walmart-weekly-sales-analysis/
 ├── README.md
 ├── excel/
-│   └── Walmart_Sales_Analysis.xlsx
+│   └── Walmart_Sales.xlsx
 ├── sql/
 │   ├── queries.sql
 │   └── images/            (8 query result screenshots)
