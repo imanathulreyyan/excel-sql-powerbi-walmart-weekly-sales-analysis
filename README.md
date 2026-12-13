@@ -242,7 +242,6 @@ A column that is sorted by another column also keeps the filter on its sort colu
 ```
 excel-sql-powerbi-walmart-weekly-sales-analysis/
 ├── README.md
-├── .gitignore
 ├── excel/
 │   └── Walmart_Sales_Analysis.xlsx
 ├── sql/
