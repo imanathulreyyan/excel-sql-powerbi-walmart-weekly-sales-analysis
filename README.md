@@ -284,4 +284,4 @@ BSc Applied Data Analytics, University of Colombo
 
 🔗 [LinkedIn](https://www.linkedin.com/in/imanathul-reyyan) · 🌐 [Portfolio](https://imanathulreyyan.github.io)
 
-*Data: Walmart Store Sales, Kaggle.*
+*Project 17 of 19 in my data analytics portfolio (Excel → SQL → Power BI → combined projects).*
