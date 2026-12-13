@@ -177,7 +177,7 @@ Normal week average: $1,041,256.
 
 ## 📉 Stage 3: Power BI
 
-Files: [`powerbi/Walmart_Sales.pbix`](powerbi/Walmart_Sales.pbix), [`powerbi/Walmart_Dashboard.pdf`](powerbi/Walmart_Dashboard.pdf), [`powerbi/Walmart_Dashboard.png`](powerbi/Walmart_Dashboard.png) and the canvas image [`powerbi/Walmart_Dashboard_Background.png`](powerbi/Walmart_Dashboard_Background.png)
+Files: [`powerbi/Walmart_Sales.pbix`](powerbi/Walmart_Sales.pbix), [`powerbi/Walmart_Dashboard.pdf`](powerbi/Walmart_Dashboard.pdf) and [`powerbi/Walmart_Dashboard.png`](powerbi/Walmart_Dashboard.png) 
 
 A one-page dashboard (1920 x 1080) built on `Walmart.csv` (6,435 rows). The `Date` column is converted with **Change Type, Using Locale, English (United Kingdom)** so that days above 12 load correctly.
 
@@ -252,8 +252,7 @@ excel-sql-powerbi-walmart-weekly-sales-analysis/
 └── powerbi/
     ├── Walmart_Sales.pbix
     ├── Walmart_Dashboard.pdf
-    ├── Walmart_Dashboard.png
-    └── Walmart_Dashboard_Background.png
+    └── Walmart_Dashboard.png
 ```
 
 ## ▶️ How to Reproduce
